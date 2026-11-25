@@ -1,0 +1,37 @@
+# Build
+
+/build*
+/out/
+/vulkan-shaders-gen
+/.cache/
+/.ccache/
+/.ccls-cache/
+
+# Models and converted weights
+
+*.gguf
+*.gguf.json
+*.pt
+
+# Datasets fetched for eval_coco.py
+
+/yolo/data/coco8/
+
+# Python
+
+/.venv
+__pycache__/
+uv.lock
+
+# IDE / OS
+
+/.idea/
+/.vs/
+/.vscode/
+/*.code-workspace
+*.swp
+*.DS_Store
+
+# AGENTS
+
+AGENTS.local.md
