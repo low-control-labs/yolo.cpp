@@ -1,7 +1,11 @@
-# yolo-cli
+# yolo.cpp
 
 Inference of YOLO26 and YOLOE ( other versions coming soon ): object detection with a fixed class list, YOLOE detection of classes you name at run time or with no prompt at all.
 Models are ultralytics `.pt` checkpoints converted to GGUF: YOLO26 detect, and YOLOE in its text-prompt and prompt-free forms (see [YOLOE](#yoloe)).
+
+[![Video](https://img.youtube.com/vi/LdhYoXquvbY/0.jpg)](https://www.youtube.com/shorts/LdhYoXquvbY)
+
+***Android app coming soon***
 
 ## Checkpoints
 
