@@ -7,6 +7,14 @@ Models are ultralytics `.pt` checkpoints converted to GGUF: YOLO26 detect, and Y
 
 ***Android app coming soon***
 
+## Getting started
+
+
+```
+git clone --recursive https://github.com/low-control-labs/yolo.cpp.git
+cd yolo.cpp
+cmake -B build && cmake --build build
+```
 ## Checkpoints
 
 The `.pt` checkpoints come from [Ultralytics](https://github.com/ultralytics/assets/releases/tag/v8.4.0). See the [YOLO26](https://docs.ultralytics.com/models/yolo26/) and [YOLOE](https://docs.ultralytics.com/models/yoloe/) docs for the model list. Ultralytics python package downloads a checkpoint by name the first time you load it (YOLOE-26 needs ultralytics 8.4.0 or later):
